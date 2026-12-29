@@ -5,8 +5,8 @@ import {
   ArrowUpRight,
   MapPin,
   Sparkles,
-  Github,
-  Linkedin,
+  GithubIcon,
+  LinkedinIcon
 } from "lucide-react";
 
 import { personalInfo } from "../data/portfolioData";
@@ -104,7 +104,7 @@ function Hero() {
               rel="noreferrer"
               className="flex items-center gap-2 text-sm text-[#B9C7D6] hover:text-white transition-colors"
             >
-              <Github size={17} />
+              <GithubIcon size={17} />
               GitHub
               <ArrowUpRight size={13} />
             </a>
@@ -115,7 +115,7 @@ function Hero() {
               rel="noreferrer"
               className="flex items-center gap-2 text-sm text-[#B9C7D6] hover:text-white transition-colors"
             >
-              <Linkedin size={17} />
+              <LinkedinIcon size={17} />
               LinkedIn
               <ArrowUpRight size={13} />
             </a>
