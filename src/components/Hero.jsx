@@ -4,11 +4,9 @@ import {
   ArrowDown,
   ArrowUpRight,
   MapPin,
-  Sparkles,
-  Github,
-  Linkedin,
+  Sparkles
 } from "lucide-react";
-
+import { FaGithub, FaLinkedin } from "react-icons/fa";
 import { personalInfo } from "../data/portfolioData";
 
 function Hero() {
@@ -104,7 +102,7 @@ function Hero() {
               rel="noreferrer"
               className="flex items-center gap-2 text-sm text-[#B9C7D6] hover:text-white transition-colors"
             >
-              <Github size={17} />
+<FaGithub size={20} />
               GitHub
               <ArrowUpRight size={13} />
             </a>
@@ -115,8 +113,7 @@ function Hero() {
               rel="noreferrer"
               className="flex items-center gap-2 text-sm text-[#B9C7D6] hover:text-white transition-colors"
             >
-              <Linkedin size={17} />
-              LinkedIn
+<FaLinkedin size={20} />              LinkedIn
               <ArrowUpRight size={13} />
             </a>
 
